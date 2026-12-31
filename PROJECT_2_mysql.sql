@@ -1,5 +1,4 @@
--- Wheat Flour Data Analysis: MySQL 8.0 version
--- Select your database first:  USE your_database_name;
+-- Wheat Flour Data Analysis: 
 
 -- Q1. Noodle flour quantity sold per month in 2023
 SELECT Group_Product,

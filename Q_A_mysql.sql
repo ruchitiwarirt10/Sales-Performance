@@ -1,7 +1,4 @@
--- Questions and results: MySQL 8.0 version
--- Saved results below come from the original SQLite queries.
--- USE your_database_name;
-
+-- Questions and results: 
 -- Q1. The quantity of noodle flour sold in 2023
 SELECT Group_Product,
        DATE_FORMAT(Posting_Date, '%Y-%m') AS MonthID,
